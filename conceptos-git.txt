@@ -1,0 +1,8 @@
+*Repositorio*
+Es la carpeta donde Git guarda todo el historial de cambios de tu proyecto. Puede estar en tu computadora o en internet como GitHub. Ahí se almacenan los archivos y todas las versiones anteriores del código.
+
+*Commit*
+Es un punto de guardado que registra los cambios que hiciste en el proyecto. Cada commit lleva un mensaje que explica qué se modificó. Sirve para volver a ese estado si lo necesitas.
+
+*Push*
+Es el comando que sube tus commits locales al repositorio remoto. Sirve para respaldar tu trabajo en la nube y para que otras personas puedan ver y descargar los cambios.
